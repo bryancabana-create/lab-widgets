@@ -7,4 +7,17 @@
     <string name="details_title">Detalles</string>
     <string name="details_description">Llegaste a la segunda pantalla del laboratorio.</string>
     <string name="go_back">Volver</string>
+
+    <string name="petmin_widget_name">PetMin · Última porción</string>
+    <string name="petmin_widget_description">Muestra la información de la última porción servida y permite registrar una nueva.</string>
+    <string name="no_portions_registered">Aún no hay porciones registradas</string>
+    <string name="register_portion">Registrar porción</string>
+    <string name="register_portion_title">Registrar porción</string>
+    <string name="select_portion_size">Selecciona el tamaño de la porción</string>
+    <string name="save_portion">Guardar porción</string>
+    <string name="portion_registered_success">Porción registrada correctamente</string>
+    <string name="last_portion_title">Última porción registrada</string>
+    <string name="size_poca">Poca</string>
+    <string name="size_media">Media</string>
+    <string name="size_mucha">Mucha</string>
 </resources>
