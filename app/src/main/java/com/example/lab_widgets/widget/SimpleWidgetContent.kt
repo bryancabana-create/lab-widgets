@@ -20,6 +20,7 @@ import androidx.glance.layout.height
 import androidx.glance.layout.padding
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
+import com.example.lab_widgets.DetailsActivity
 import com.example.lab_widgets.MainActivity
 import com.example.lab_widgets.R
 
@@ -52,6 +53,10 @@ private fun WidgetContent() {
         Button(
             text = context.getString(R.string.home_title),
             onClick = actionStartActivity<MainActivity>(),
+        )
+        Button(
+            text = context.getString(R.string.details_title),
+            onClick = actionStartActivity<DetailsActivity>(),
         )
     }
 }

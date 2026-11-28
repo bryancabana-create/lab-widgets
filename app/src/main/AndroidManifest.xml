@@ -24,6 +24,11 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".DetailsActivity"
+            android:exported="false"
+            android:label="@string/details_title" />
+
         <receiver
             android:name=".widget.SimpleWidget"
             android:exported="false"

@@ -2,6 +2,9 @@
     <string name="app_name">Lab de widgets</string>
     <string name="home_title">Página principal</string>
     <string name="widget_name">Accesos del laboratorio</string>
-    <string name="widget_description">Abre la página principal desde la pantalla de inicio.</string>
+    <string name="widget_description">Abre la página principal o los detalles desde la pantalla de inicio.</string>
     <string name="widget_prompt">¿Adónde quieres ir?</string>
+    <string name="details_title">Detalles</string>
+    <string name="details_description">Llegaste a la segunda pantalla del laboratorio.</string>
+    <string name="go_back">Volver</string>
 </resources>
